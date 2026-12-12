@@ -1,0 +1,101 @@
+Campaign_ID,Company,Campaign_Type,Target_Audience,Duration,Channel_Used,Conversion_Rate,Acquisition_Cost,ROI,Location,Language,Clicks,Impressions,Engagement_Score,Customer_Segment,Date,CTR,Estimated_CPC,Conversion_Rate_Percentage,Performance
+1,Innovate Industries,Email,Men 18-24,30,Google Ads,0.04,16174.0,6.29,Chicago,Spanish,506,1922,6,Health & Wellness,2021-01-01,26.33,31.96,4.0,Average
+2,NexGen Systems,Email,Women 35-44,60,Google Ads,0.12,11566.0,5.61,New York,German,116,7523,7,Fashionistas,2021-01-02,1.54,99.71,12.0,High
+3,Alpha Innovations,Influencer,Men 25-34,30,YouTube,0.07,10200.0,7.18,Los Angeles,French,584,7698,1,Outdoor Adventurers,2021-01-03,7.59,17.47,7.0,High
+4,DataTech Solutions,Display,All Ages,60,YouTube,0.11,12724.0,5.55,Miami,Mandarin,217,1820,7,Health & Wellness,2021-01-04,11.92,58.64,11.0,High
+5,NexGen Systems,Email,Men 25-34,15,YouTube,0.05,16452.0,6.5,Los Angeles,Mandarin,379,4201,3,Health & Wellness,2021-01-05,9.02,43.41,5.0,High
+6,DataTech Solutions,Display,All Ages,15,Instagram,0.07,9716.0,4.36,New York,German,100,1643,1,Foodies,2021-01-06,6.09,97.16,7.0,High
+7,NexGen Systems,Email,Women 35-44,60,Website,0.13,11067.0,2.86,Los Angeles,Spanish,817,8749,10,Tech Enthusiasts,2021-01-07,9.34,13.55,13.0,High
+8,DataTech Solutions,Search,Men 18-24,45,Google Ads,0.08,13280.0,5.55,Los Angeles,Mandarin,624,7854,7,Outdoor Adventurers,2021-01-08,7.94,21.28,8.0,High
+9,Alpha Innovations,Social Media,Women 35-44,15,Facebook,0.09,18066.0,6.73,Chicago,German,861,1754,6,Tech Enthusiasts,2021-01-09,49.09,20.98,9.0,High
+10,TechCorp,Email,Women 35-44,15,Instagram,0.09,13766.0,3.78,Los Angeles,English,642,3856,3,Tech Enthusiasts,2021-01-10,16.65,21.44,9.0,High
+11,NexGen Systems,Display,Men 25-34,45,Email,0.12,8590.0,3.49,New York,Spanish,321,6628,10,Tech Enthusiasts,2021-01-11,4.84,26.76,12.0,High
+12,Innovate Industries,Influencer,Men 25-34,60,Google Ads,0.05,17502.0,3.59,Los Angeles,Mandarin,659,8948,1,Foodies,2021-01-12,7.36,26.56,5.0,High
+13,TechCorp,Social Media,Men 25-34,60,Facebook,0.09,17189.0,4.91,Chicago,Mandarin,677,8817,10,Tech Enthusiasts,2021-01-13,7.68,25.39,9.0,High
+14,TechCorp,Email,Men 25-34,45,Instagram,0.14,9975.0,7.06,New York,German,994,2201,4,Health & Wellness,2021-01-14,45.16,10.04,14.0,High
+15,TechCorp,Display,All Ages,45,Website,0.04,11346.0,5.28,Chicago,Spanish,482,8470,1,Outdoor Adventurers,2021-01-15,5.69,23.54,4.0,Average
+16,Innovate Industries,Social Media,Women 35-44,60,YouTube,0.11,9407.0,2.91,New York,German,299,1512,5,Health & Wellness,2021-01-16,19.78,31.46,11.0,High
+17,Innovate Industries,Display,Women 35-44,45,Website,0.08,5478.0,4.53,Houston,English,931,2488,3,Fashionistas,2021-01-17,37.42,5.88,8.0,High
+18,Alpha Innovations,Influencer,Men 18-24,15,Instagram,0.14,9485.0,4.48,Miami,French,218,9264,9,Health & Wellness,2021-01-18,2.35,43.51,14.0,High
+19,Alpha Innovations,Social Media,Men 25-34,60,Google Ads,0.07,19224.0,6.08,New York,French,182,5798,1,Foodies,2021-01-19,3.14,105.63,7.0,High
+20,DataTech Solutions,Influencer,Men 25-34,15,Google Ads,0.09,10258.0,3.83,Miami,French,193,3677,1,Tech Enthusiasts,2021-01-20,5.25,53.15,9.0,High
+21,DataTech Solutions,Search,Women 25-34,15,Email,0.04,16580.0,7.99,New York,Spanish,975,1561,3,Outdoor Adventurers,2021-01-21,62.46,17.01,4.0,Average
+22,TechCorp,Influencer,All Ages,30,Facebook,0.02,12824.0,6.21,New York,French,319,8586,2,Foodies,2021-01-22,3.72,40.2,2.0,Average
+23,NexGen Systems,Social Media,Women 35-44,15,YouTube,0.13,8699.0,2.12,Miami,French,646,3841,5,Health & Wellness,2021-01-23,16.82,13.47,13.0,High
+24,Innovate Industries,Email,Women 25-34,15,Facebook,0.04,17608.0,7.31,Miami,Spanish,764,2157,8,Health & Wellness,2021-01-24,35.42,23.05,4.0,Average
+25,NexGen Systems,Social Media,Men 18-24,60,YouTube,0.07,8773.0,6.03,Miami,Mandarin,527,1733,1,Fashionistas,2021-01-25,30.41,16.65,7.0,High
+26,NexGen Systems,Search,Women 25-34,45,Instagram,0.04,14756.0,6.23,Houston,English,809,8236,10,Health & Wellness,2021-01-26,9.82,18.24,4.0,Average
+27,Alpha Innovations,Email,Women 25-34,45,Facebook,0.09,9182.0,6.03,Houston,English,953,6916,5,Fashionistas,2021-01-27,13.78,9.63,9.0,High
+28,TechCorp,Email,Men 25-34,30,YouTube,0.07,6601.0,3.29,New York,Spanish,604,2420,3,Foodies,2021-01-28,24.96,10.93,7.0,High
+29,TechCorp,Influencer,Men 18-24,60,Email,0.09,11552.0,7.12,Chicago,Spanish,384,7620,7,Tech Enthusiasts,2021-01-29,5.04,30.08,9.0,High
+30,TechCorp,Social Media,Women 25-34,30,Email,0.09,11608.0,3.61,Los Angeles,Spanish,952,4055,1,Tech Enthusiasts,2021-01-30,23.48,12.19,9.0,High
+31,Innovate Industries,Search,Men 25-34,45,Instagram,0.07,13124.0,2.77,Houston,Mandarin,512,4837,4,Tech Enthusiasts,2021-01-31,10.59,25.63,7.0,High
+32,NexGen Systems,Influencer,All Ages,45,YouTube,0.07,13245.0,6.83,New York,English,309,2885,7,Foodies,2021-02-01,10.71,42.86,7.0,High
+33,NexGen Systems,Display,Women 35-44,45,Email,0.06,5796.0,4.42,New York,Spanish,367,3218,9,Foodies,2021-02-02,11.4,15.79,6.0,High
+34,Alpha Innovations,Influencer,Women 25-34,45,Google Ads,0.14,15082.0,2.71,Los Angeles,German,243,5724,4,Health & Wellness,2021-02-03,4.25,62.07,14.0,High
+35,NexGen Systems,Influencer,Men 18-24,30,YouTube,0.07,18332.0,7.81,Houston,Spanish,360,5349,6,Fashionistas,2021-02-04,6.73,50.92,7.0,High
+36,TechCorp,Display,Men 25-34,60,Instagram,0.09,13256.0,2.51,Miami,German,250,7373,3,Health & Wellness,2021-02-05,3.39,53.02,9.0,High
+37,DataTech Solutions,Display,All Ages,45,Email,0.04,15779.0,7.24,New York,Spanish,822,7152,1,Foodies,2021-02-06,11.49,19.2,4.0,Average
+38,Innovate Industries,Influencer,Men 18-24,60,Facebook,0.06,7683.0,2.62,Houston,French,833,9772,8,Tech Enthusiasts,2021-02-07,8.52,9.22,6.0,High
+39,Innovate Industries,Search,Men 25-34,30,Instagram,0.11,14742.0,2.21,Chicago,Spanish,663,9473,10,Tech Enthusiasts,2021-02-08,7.0,22.24,11.0,High
+40,Innovate Industries,Search,Men 18-24,45,Google Ads,0.08,15495.0,6.97,Chicago,German,268,5495,6,Fashionistas,2021-02-09,4.88,57.82,8.0,High
+41,DataTech Solutions,Social Media,All Ages,30,Website,0.04,18684.0,4.57,New York,French,212,4718,4,Foodies,2021-02-10,4.49,88.13,4.0,Average
+42,Alpha Innovations,Search,Men 25-34,45,Email,0.01,13096.0,3.44,Los Angeles,French,360,2776,1,Foodies,2021-02-11,12.97,36.38,1.0,Low
+43,Innovate Industries,Display,Men 25-34,60,Instagram,0.09,7818.0,5.6,Houston,French,598,8637,5,Fashionistas,2021-02-12,6.92,13.07,9.0,High
+44,Innovate Industries,Display,All Ages,30,Instagram,0.09,8214.0,4.77,Chicago,English,988,1612,5,Fashionistas,2021-02-13,61.29,8.31,9.0,High
+45,DataTech Solutions,Email,Men 18-24,45,Google Ads,0.04,6882.0,3.31,Miami,English,282,8038,7,Tech Enthusiasts,2021-02-14,3.51,24.4,4.0,Average
+46,NexGen Systems,Display,Women 35-44,60,Google Ads,0.03,13470.0,6.8,Miami,English,992,8036,8,Health & Wellness,2021-02-15,12.34,13.58,3.0,Average
+47,DataTech Solutions,Search,Men 25-34,60,YouTube,0.06,14948.0,7.4,New York,French,903,3940,3,Foodies,2021-02-16,22.92,16.55,6.0,High
+48,Innovate Industries,Social Media,Men 18-24,60,Instagram,0.04,15255.0,3.8,Chicago,French,629,1824,3,Health & Wellness,2021-02-17,34.48,24.25,4.0,Average
+49,TechCorp,Display,All Ages,60,Facebook,0.1,9510.0,5.25,Houston,French,190,2071,4,Tech Enthusiasts,2021-02-18,9.17,50.05,10.0,High
+50,TechCorp,Social Media,Women 25-34,45,Email,0.11,7521.0,3.98,Los Angeles,German,150,7377,8,Tech Enthusiasts,2021-02-19,2.03,50.14,11.0,High
+51,NexGen Systems,Search,Men 25-34,60,Facebook,0.12,10405.0,5.79,Los Angeles,French,134,8463,9,Foodies,2021-02-20,1.58,77.65,12.0,High
+52,NexGen Systems,Search,Men 25-34,15,Website,0.1,15955.0,6.48,Houston,French,657,9831,7,Foodies,2021-02-21,6.68,24.28,10.0,High
+53,TechCorp,Email,Men 18-24,30,Facebook,0.13,15428.0,7.62,Houston,French,385,4937,6,Tech Enthusiasts,2021-02-22,7.8,40.07,13.0,High
+54,NexGen Systems,Display,Women 35-44,45,YouTube,0.02,19832.0,3.35,New York,English,537,4739,9,Outdoor Adventurers,2021-02-23,11.33,36.93,2.0,Average
+55,NexGen Systems,Social Media,Men 18-24,30,YouTube,0.05,17375.0,6.15,Miami,Spanish,450,6012,7,Foodies,2021-02-24,7.49,38.61,5.0,High
+56,NexGen Systems,Display,Men 25-34,15,Website,0.13,8903.0,3.7,Miami,English,178,8529,9,Health & Wellness,2021-02-25,2.09,50.02,13.0,High
+57,NexGen Systems,Email,Women 35-44,15,Website,0.04,14511.0,6.66,Chicago,English,164,2122,8,Foodies,2021-02-26,7.73,88.48,4.0,Average
+58,Innovate Industries,Email,Men 18-24,60,Email,0.06,17305.0,2.7,New York,French,569,1850,2,Fashionistas,2021-02-27,30.76,30.41,6.0,High
+59,Alpha Innovations,Email,Women 25-34,45,Email,0.04,18063.0,4.93,Chicago,English,330,6920,6,Foodies,2021-02-28,4.77,54.74,4.0,Average
+60,Innovate Industries,Display,Men 25-34,15,Email,0.05,10293.0,6.8,Miami,French,256,3421,9,Health & Wellness,2021-03-01,7.48,40.21,5.0,High
+61,DataTech Solutions,Email,Men 25-34,45,Email,0.05,8785.0,2.27,New York,German,849,9217,5,Fashionistas,2021-03-02,9.21,10.35,5.0,High
+62,TechCorp,Email,Men 25-34,30,Email,0.09,13848.0,5.32,Los Angeles,French,261,1958,2,Tech Enthusiasts,2021-03-03,13.33,53.06,9.0,High
+63,Innovate Industries,Influencer,Women 35-44,60,Email,0.01,14435.0,7.04,Houston,Mandarin,592,3596,4,Foodies,2021-03-04,16.46,24.38,1.0,Low
+64,NexGen Systems,Search,Men 18-24,30,Facebook,0.02,14001.0,3.71,Chicago,English,201,8702,10,Outdoor Adventurers,2021-03-05,2.31,69.66,2.0,Average
+65,DataTech Solutions,Display,All Ages,45,Website,0.11,8841.0,7.43,Houston,French,648,9122,9,Fashionistas,2021-03-06,7.1,13.64,11.0,High
+66,NexGen Systems,Search,All Ages,60,YouTube,0.04,11366.0,7.28,Los Angeles,Mandarin,187,5048,8,Health & Wellness,2021-03-07,3.7,60.78,4.0,Average
+67,Alpha Innovations,Display,Women 25-34,30,YouTube,0.07,12910.0,6.33,Miami,Spanish,839,5569,7,Foodies,2021-03-08,15.07,15.39,7.0,High
+68,TechCorp,Search,Women 25-34,60,YouTube,0.12,7823.0,2.72,New York,Mandarin,240,2512,6,Tech Enthusiasts,2021-03-09,9.55,32.6,12.0,High
+69,TechCorp,Display,All Ages,15,Facebook,0.03,11864.0,7.98,Chicago,French,932,9973,9,Tech Enthusiasts,2021-03-10,9.35,12.73,3.0,Average
+70,Innovate Industries,Email,All Ages,15,Facebook,0.1,17414.0,4.74,Los Angeles,German,694,2836,2,Foodies,2021-03-11,24.47,25.09,10.0,High
+71,Alpha Innovations,Search,Men 25-34,30,Website,0.13,18201.0,5.58,New York,German,202,6745,8,Tech Enthusiasts,2021-03-12,2.99,90.1,13.0,High
+72,Alpha Innovations,Social Media,All Ages,15,Email,0.03,9549.0,5.61,Chicago,French,416,9187,7,Health & Wellness,2021-03-13,4.53,22.95,3.0,Average
+73,TechCorp,Social Media,Women 35-44,15,YouTube,0.13,16635.0,7.46,Miami,English,576,9999,10,Health & Wellness,2021-03-14,5.76,28.88,13.0,High
+74,NexGen Systems,Influencer,All Ages,45,Facebook,0.1,9310.0,5.63,New York,German,300,3687,9,Foodies,2021-03-15,8.14,31.03,10.0,High
+75,NexGen Systems,Display,All Ages,15,YouTube,0.11,5158.0,6.67,Chicago,German,776,4238,3,Health & Wellness,2021-03-16,18.31,6.65,11.0,High
+76,Innovate Industries,Search,Men 25-34,30,Instagram,0.04,15182.0,2.03,Houston,English,492,7364,2,Fashionistas,2021-03-17,6.68,30.86,4.0,Average
+77,Innovate Industries,Display,Men 18-24,45,Google Ads,0.08,5703.0,3.23,Chicago,German,763,8501,10,Foodies,2021-03-18,8.98,7.47,8.0,High
+78,Innovate Industries,Search,Women 35-44,60,Google Ads,0.02,12008.0,4.82,Miami,Spanish,817,7892,2,Health & Wellness,2021-03-19,10.35,14.7,2.0,Average
+79,NexGen Systems,Display,Women 35-44,45,Google Ads,0.13,15850.0,7.74,New York,Spanish,791,3594,4,Outdoor Adventurers,2021-03-20,22.01,20.04,13.0,High
+80,Alpha Innovations,Influencer,Women 25-34,30,Email,0.1,9813.0,6.57,Miami,French,737,9941,6,Fashionistas,2021-03-21,7.41,13.31,10.0,High
+81,Innovate Industries,Influencer,Women 35-44,60,Google Ads,0.14,19300.0,7.62,Miami,Mandarin,159,3643,1,Outdoor Adventurers,2021-03-22,4.36,121.38,14.0,High
+82,NexGen Systems,Social Media,Women 25-34,45,YouTube,0.12,17772.0,6.33,New York,English,913,1921,5,Foodies,2021-03-23,47.53,19.47,12.0,High
+83,Innovate Industries,Influencer,Women 25-34,60,Facebook,0.1,17293.0,3.74,Houston,Spanish,238,8969,6,Outdoor Adventurers,2021-03-24,2.65,72.66,10.0,High
+84,NexGen Systems,Search,All Ages,60,YouTube,0.08,8398.0,3.99,Miami,English,134,3108,1,Health & Wellness,2021-03-25,4.31,62.67,8.0,High
+85,Alpha Innovations,Influencer,Women 35-44,60,Email,0.15,15866.0,2.3,Houston,French,159,2139,10,Health & Wellness,2021-03-26,7.43,99.79,15.0,High
+86,TechCorp,Social Media,All Ages,30,YouTube,0.13,7515.0,7.38,Houston,Mandarin,635,8489,3,Foodies,2021-03-27,7.48,11.83,13.0,High
+87,DataTech Solutions,Email,Women 25-34,15,YouTube,0.15,19026.0,2.22,Miami,Mandarin,187,2573,10,Fashionistas,2021-03-28,7.27,101.74,15.0,High
+88,TechCorp,Search,Men 18-24,60,Facebook,0.14,8280.0,7.89,New York,German,537,3042,1,Outdoor Adventurers,2021-03-29,17.65,15.42,14.0,High
+89,Alpha Innovations,Display,Women 25-34,30,Google Ads,0.1,18251.0,4.41,New York,Spanish,597,8117,6,Tech Enthusiasts,2021-03-30,7.35,30.57,10.0,High
+90,DataTech Solutions,Display,All Ages,15,Instagram,0.07,13108.0,2.01,Houston,German,550,3839,7,Tech Enthusiasts,2021-03-31,14.33,23.83,7.0,High
+91,NexGen Systems,Influencer,Women 35-44,15,YouTube,0.09,15477.0,6.98,Houston,English,956,9087,3,Foodies,2021-04-01,10.52,16.19,9.0,High
+92,TechCorp,Email,Men 25-34,45,Email,0.09,17705.0,7.0,New York,Spanish,628,9545,4,Outdoor Adventurers,2021-04-02,6.58,28.19,9.0,High
+93,Innovate Industries,Display,Women 35-44,15,Instagram,0.05,18470.0,2.57,Chicago,English,938,7879,10,Fashionistas,2021-04-03,11.91,19.69,5.0,High
+94,NexGen Systems,Display,Men 25-34,45,Instagram,0.01,14438.0,7.19,New York,French,147,6497,10,Health & Wellness,2021-04-04,2.26,98.22,1.0,Low
+95,NexGen Systems,Search,Men 18-24,45,Facebook,0.08,6278.0,4.93,Miami,German,776,4289,8,Foodies,2021-04-05,18.09,8.09,8.0,High
+96,TechCorp,Social Media,All Ages,15,Email,0.08,5185.0,4.61,New York,French,108,9532,1,Tech Enthusiasts,2021-04-06,1.13,48.01,8.0,High
+97,Innovate Industries,Email,Women 25-34,15,Instagram,0.14,18799.0,3.69,Miami,French,395,6079,8,Health & Wellness,2021-04-07,6.5,47.59,14.0,High
+98,Alpha Innovations,Search,All Ages,60,Facebook,0.04,7365.0,7.96,New York,French,419,4484,1,Fashionistas,2021-04-08,9.34,17.58,4.0,Average
+99,Alpha Innovations,Search,All Ages,60,Instagram,0.02,6565.0,3.12,New York,French,463,6061,8,Foodies,2021-04-09,7.64,14.18,2.0,Average
+100,TechCorp,Display,All Ages,60,Facebook,0.09,9022.0,5.58,Miami,Spanish,521,2572,4,Tech Enthusiasts,2021-04-10,20.26,17.32,9.0,High

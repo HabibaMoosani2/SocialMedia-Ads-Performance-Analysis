@@ -1,0 +1,55 @@
+SOCIAL MEDIA ADS PERFORMANCE ANALYSIS
+==========================================
+
+OVERALL SUMMARY
+--------------------
+Total Campaigns: 100
+Total Clicks: 51099
+Total Impressions: 560625
+Total Acquisition Cost: 1268459.0
+Average Conversion Rate (%): 7.98
+Average ROI: 5.17
+
+PLATFORM / CHANNEL COMPARISON
+------------------------------
+Facebook: Average ROI = 5.81, Average CTR = 9.54%
+YouTube: Average ROI = 5.57, Average CTR = 11.41%
+Google Ads: Average ROI = 5.24, Average CTR = 7.59%
+Website: Average ROI = 5.23, Average CTR = 7.06%
+Email: Average ROI = 5.08, Average CTR = 8.58%
+Instagram: Average ROI = 4.01, Average CTR = 9.71%
+
+CAMPAIGN TYPE COMPARISON
+-------------------------
+Influencer: Average ROI = 5.43, Average conversion rate = 8.76%
+Display: Average ROI = 5.18, Average conversion rate = 7.58%
+Search: Average ROI = 5.18, Average conversion rate = 6.86%
+Social Media: Average ROI = 5.14, Average conversion rate = 8.62%
+Email: Average ROI = 4.96, Average conversion rate = 8.5%
+
+TOP 5 CAMPAIGNS BY ROI
+------------------------
+Campaign ID: 21 | ROI: 7.99 | Channel: Email
+Campaign ID: 69 | ROI: 7.98 | Channel: Facebook
+Campaign ID: 98 | ROI: 7.96 | Channel: Facebook
+Campaign ID: 88 | ROI: 7.89 | Channel: Facebook
+Campaign ID: 35 | ROI: 7.81 | Channel: YouTube
+
+BOTTOM 5 CAMPAIGNS BY ROI
+---------------------------
+Campaign ID: 90 | ROI: 2.01 | Channel: Instagram
+Campaign ID: 76 | ROI: 2.03 | Channel: Instagram
+Campaign ID: 23 | ROI: 2.12 | Channel: YouTube
+Campaign ID: 39 | ROI: 2.21 | Channel: Instagram
+Campaign ID: 87 | ROI: 2.22 | Channel: YouTube
+
+RECOMMENDATIONS
+------------------
+1. Review campaigns on Facebook: it has the highest average ROI among the channels.
+2. Study Influencer campaigns because this campaign type has the highest average ROI.
+3. Check low-ROI campaigns and review their audience, channel, duration and campaign cost before changing budgets.
+4. Test changes on a small budget first, then compare the results before scaling.
+
+DATA LIMITATIONS
+------------------
+The dataset does not contain separate Ad_Spend, Revenue, Likes, Shares, Views or conversion-count columns. Therefore, true CPC based on ad spend, ROAS, revenue totals, likes and shares cannot be calculated. Acquisition_Cost is used only as a cost proxy for estimated CPC. ROI is reported as provided in the dataset and is not treated as ROAS.
